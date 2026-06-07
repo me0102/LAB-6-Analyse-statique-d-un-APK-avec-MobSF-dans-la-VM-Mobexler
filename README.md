@@ -1,17 +1,5 @@
 # LAB-6-Analyse-statique-d-un-APK-avec-MobSF-dans-la-VM-Mobexler
 
-# Rapport d'Analyse Statique — Application F-Droid
-
-## Métadonnées du rapport
-
-- **Date d'exécution :** 17 mai 2026
-- **Analyste responsable :** Malika
-- **Fichier examiné :** F-Droid.apk — SHA-256 : `985f5181d48bb6bafd54083a048b391271e0ab28385881cc41294fb01a222762`
-- **Version de l'application :** 1.23.2 (code interne : 1023052)
-- **Identifiant de paquet :** `org.fdroid.fdroid`
-- **Plateforme d'analyse :** MobSF v4.5.0
-- **Indice de sécurité obtenu :** 62/100 — Niveau de risque faible (Grade A)
-- **Traceurs publicitaires identifiés :** 1 sur 432 (ACRA — outil de rapport de plantage)
 
 ---
 
@@ -191,4 +179,3 @@ L'examen statique de F-Droid version 1.23.2 positionne cette application dans un
 
 ---
 
-*Document produit sur la base des données issues de MobSF v4.5.0 — Analyse conduite le 17 mai 2026.*
